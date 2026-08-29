@@ -54,20 +54,21 @@ A community-curated collection of awesome AI tools, frameworks, learning resourc
 *   [Microsoft MCP Servers](https://github.com/microsoft/mcp) - Official Microsoft MCP implementations for AI data access and tool integration. TypeScript / Python.
 
 ### Agents
-*   [AutoGPT](https://github.com/Significant-Gravitas/Auto-GPT) - An experimental open-source attempt to make GPT-4 fully autonomous.
-*   [Microsoft AutoGen](https://github.com/microsoft/autogen) ⭐54k - Event-driven multi-agent framework with distributed execution. Python.
+*   [Agent QA](https://github.com/vostride/agent-qa) - Authors and runs natural-language regression tests for web, Android, and iOS applications.
 *   [Agent-S](https://github.com/simular-ai/Agent-S) - Open framework using computers like a human via Agent-Computer Interface. Python.
-*   [OpenClaw](https://openclaw.ai/) - Personal AI assistant that runs locally on user devices (formerly Clawdbot/Moltbot). [GitHub](https://github.com/openclaw/openclaw).
-*   [Jules](https://jules.google) - Google's proactive, autonomous coding agent that integrates with your repositories.
-*   [Codex CLI](https://developers.openai.com/codex/cli/) - OpenAI's coding agent that runs locally from your terminal.
-*   [Claude Cowork](https://claude-cowork.net/) - AI coworker for task automation, workflow execution, and file management.
-*   [Fluid](https://www.fluid.sh/) - Secure infrastructure agent that clones production into sandboxes for AI operations.
-*   [TradingAgents](https://github.com/TauricResearch/TradingAgents) - Multi-agent financial trading framework (Analysts, Traders, Risk Managers).
-*   [browser-use](https://github.com/browser-use/browser-use) - Make websites accessible to AI agents via natural language.
 *   [AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk) - Automated job application agent (Auto-Apply).
-*   [smolagents](https://github.com/huggingface/smolagents) - Barebones library for agents that think in code (Python snippets actions).
+*   [AutoGPT](https://github.com/Significant-Gravitas/Auto-GPT) - An experimental open-source attempt to make GPT-4 fully autonomous.
+*   [browser-use](https://github.com/browser-use/browser-use) - Make websites accessible to AI agents via natural language.
+*   [Claude Cowork](https://claude-cowork.net/) - AI coworker for task automation, workflow execution, and file management.
+*   [Codex CLI](https://developers.openai.com/codex/cli/) - OpenAI's coding agent that runs locally from your terminal.
+*   [Fluid](https://www.fluid.sh/) - Secure infrastructure agent that clones production into sandboxes for AI operations.
+*   [Jules](https://jules.google) - Google's proactive, autonomous coding agent that integrates with your repositories.
+*   [Microsoft AutoGen](https://github.com/microsoft/autogen) ⭐54k - Event-driven multi-agent framework with distributed execution. Python.
+*   [OpenClaw](https://openclaw.ai/) - Personal AI assistant that runs locally on user devices (formerly Clawdbot/Moltbot). [GitHub](https://github.com/openclaw/openclaw).
 *   [OpenManus](https://github.com/mannaandpoem/OpenManus) - Open-source implementation of the Manus AI agent concept (Dockerized).
 *   [Pi Coding Agent](https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent) - Minimal, opinionated coding agent CLI and unified LLM API.
+*   [smolagents](https://github.com/huggingface/smolagents) - Barebones library for agents that think in code (Python snippets actions).
+*   [TradingAgents](https://github.com/TauricResearch/TradingAgents) - Multi-agent financial trading framework (Analysts, Traders, Risk Managers).
 
 ### Development Tools
 
