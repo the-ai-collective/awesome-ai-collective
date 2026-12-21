@@ -55,6 +55,7 @@ A community-curated collection of awesome AI tools, frameworks, learning resourc
 
 ### Agents
 *   [AutoGPT](https://github.com/Significant-Gravitas/Auto-GPT) - An experimental open-source attempt to make GPT-4 fully autonomous.
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A tutor skill with source-grounded study planning, table-driven permissions and scripted behavior checks; own-material generation requires API keys.
 *   [Microsoft AutoGen](https://github.com/microsoft/autogen) ⭐54k - Event-driven multi-agent framework with distributed execution. Python.
 *   [Agent-S](https://github.com/simular-ai/Agent-S) - Open framework using computers like a human via Agent-Computer Interface. Python.
 *   [OpenClaw](https://openclaw.ai/) - Personal AI assistant that runs locally on user devices (formerly Clawdbot/Moltbot). [GitHub](https://github.com/openclaw/openclaw).
