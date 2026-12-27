@@ -108,6 +108,7 @@ A community-curated collection of awesome AI tools, frameworks, learning resourc
 
 ### Video Generation
 *   [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) - Largest open-source video generation model (13B params).
+*   [LobbyClip](https://www.lobbyclip.com/) - Creates short Hotel Lobby-style AI duo videos from two photos; paid hosted service.
 
 ## Infrastructure
 
